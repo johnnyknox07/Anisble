@@ -57,7 +57,7 @@ These settings benefit all users, regardless of technology focus.
 Shows the current OpenShift project when logged in:
 ```bash
 [user@host folder (my-namespace)]$
-
+```
 ---
 
 ### 🧩 Vim Plugins (General)
