@@ -59,7 +59,7 @@
       loop: "{{ vim_plugins_list }}"
       ansible.builtin.git:
         repo: "{{ item }}"
-        dest: ~/.vim/bundle/{{ item.split('/')[-1] | regex_replace('\.git$') }}
+        dest: /usr/share/vim/vimfiles/pack/vendor/start/{{ item.split('/')[-1] | regex_replace('\.git$') }}
 
     - name: Render terminal profile template
       notify: Reload terminal
