@@ -1,6 +1,11 @@
 ansible_python_interpreter: /usr/bin/python3
 ansible_become_password: student
 
+my_packages:
+  - "https://gitlab.com/gitlab-org/cli/-/releases/v1.47.0/downloads/glab_1.47.0_linux_amd64.rpm"
+  - sqlite
+  - ansible-lint
+
 system_dir_list:
   - /usr/share/vim/vimfiles/pack/vendor/start
   - /usr/share/vim/vimfiles/pack/vendor/opt

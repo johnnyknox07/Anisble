@@ -32,9 +32,7 @@
     - name: Ensure needed packages are installed
       become: true
       ansible.builtin.dnf:
-        name:
-          - sqlite
-          - "https://gitlab.com/gitlab-org/cli/-/releases/v1.47.0/downloads/glab_1.47.0_linux_amd64.rpm"
+        name: "{{ my_packages }}"
         state: installed
         disable_gpg_check: true
 
