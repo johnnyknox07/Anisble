@@ -32,7 +32,7 @@
     - name: Ensure needed packages are installed
       become: true
       ansible.builtin.dnf:
-        name: "{{ my_packages }}"
+        name: "{{ rpm_packages }}"
         state: installed
         disable_gpg_check: true
 
@@ -44,7 +44,7 @@
 
     - name: Ensure needed python packages are installed
       ansible.builtin.pip:
-        name: yamllint
+        name: "{{ python_packages }}"
         state: present
         extra_args: --user
 
