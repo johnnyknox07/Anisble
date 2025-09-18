@@ -74,24 +74,25 @@ Shows the current OpenShift project when logged in:
 
 ### ☸️ OpenShift Aliases
 
-| Alias               | Description                                                                                                              |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------|
-| `al`                | Admin Login i.e. `oc login -u admin -p redhatocp https://api.ocp4.example.com:6443`                                      |
-| `dl`                | Developer Login i.e. `oc login -u developer -p developer https://api.ocp4.example.com:6443`                              |
-| `ccl`               | Central Cluster Login (Good for ACS courses) i.e. `oc login -u admin -p redhatocp https://api.ocp4.example.com:6443`     |
-| `lcl`               | Local Cluster Login (Good for ACM courses) i.e. `oc login -u admin -p redhatocp https://api.ocp4.example.com:6443`       |
-| `mcl`               | Managed Cluster Login (Good for ACM courses) i.e. `oc login -u admin -p redhatocp https://api.ocp4-mng.example.com:6443` |
-| `clustercheck`      | Checks if OpenShift is ready to be used                                                                                  |
-| `events`            | Check the project events in chronological order. Usage `events ${project_name}`                                          |
-| `podsw`             | Same as `oc get pods -o wide -n ${project_name}`                                                                         |
-| `ocd`               | `oc describe`                                                                                                            |
-| `ocp`               | `oc project`                                                                                                             |
-| `ocg`               | `oc get`                                                                                                                 |
-| `ocl`               | `oc logs`                                                                                                                |
-| `showtaints`        | Show node taints                                                                                                         |
-| `showpods`          | Show all pods and where they are running                                                                                 |
-| `showcapacity`      | Show cluster compute capacity                                                                                            |
-| `showallocatable`   | Show allocatable compute capacity                                                                                        |
+| Alias               | Description                                                                                                                    |
+|---------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| `al`                | Admin Login i.e. `oc login -u admin -p redhatocp https://api.ocp4.example.com:6443`                                            |
+| `dl`                | Developer Login i.e. `oc login -u developer -p developer https://api.ocp4.example.com:6443`                                    |
+| `ccl`               | Central Cluster Login (ACS courses) i.e. `oc login -u admin -p redhatocp https://api.ocp4.example.com:6443`                    |
+| `lcl`               | Local Cluster Login (ACM courses) i.e. `oc login -u admin -p redhatocp https://api.ocp4.example.com:6443`                      |
+| `mcl`               | Managed Cluster Login (ACM courses) i.e. `oc login -u admin -p redhatocp https://api.ocp4-mng.example.com:6443`                |
+| `vl`                | Virtual Admin Login (OpenShift Virt courses) i.e. `oc login -u vt-admin -p vt-redhatocp https://api.ocp4.example.com:6443`     |
+| `clustercheck`      | Checks if OpenShift is ready to be used                                                                                        |
+| `events`            | Check the project events in chronological order. Usage `events ${project_name}`                                                |
+| `podsw`             | Same as `oc get pods -o wide -n ${project_name}`                                                                               |
+| `ocd`               | `oc describe`                                                                                                                  |
+| `ocp`               | `oc project`                                                                                                                   |
+| `ocg`               | `oc get`                                                                                                                       |
+| `ocl`               | `oc logs`                                                                                                                      |
+| `showtaints`        | Show node taints                                                                                                               |
+| `showpods`          | Show all pods and where they are running                                                                                       |
+| `showcapacity`      | Show cluster compute capacity                                                                                                  |
+| `showallocatable`   | Show allocatable compute capacity                                                                                              |
 
 ---
 

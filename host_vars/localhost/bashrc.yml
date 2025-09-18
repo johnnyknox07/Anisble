@@ -28,6 +28,7 @@ my_bashrc: |
   alias mcl="oc login -u admin -p redhatocp https://api.ocp4-mng.example.com:6443"
   alias dl="oc login -u developer -p developer https://api.ocp4.example.com:6443"
   alias al="oc login -u admin -p redhatocp https://api.ocp4.example.com:6443"
+  alias vl="oc login -u vt-admin -p vt-redhatocp https://api.ocp4.example.com:6443"
   alias clustercheck="ssh lab@utility ./wait.sh"
   alias events="oc get events --sort-by='.lastTimestamp' -n \$1"
   alias podsw="oc get pods -o wide -n \$1"
